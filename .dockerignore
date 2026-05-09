@@ -1,0 +1,11 @@
+node_modules
+.expo
+dist
+.env
+api-server.log
+api-server.err.log
+expo-server.log
+expo-server.err.log
+expo-web.log
+expo-web.err.log
+npm-debug.log*

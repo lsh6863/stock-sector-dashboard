@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Sector Money Flow",
+    "slug": "stock-sector-dashboard",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F7F7F4"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sectormoneyflow.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.sectormoneyflow.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F7F7F4"
+      },
+      "permissions": []
+    },
+    "extra": {
+      "apiBaseUrl": "http://localhost:4000",
+      "kisBaseUrl": "https://openapi.koreainvestment.com:9443",
+      "pollIntervalMs": 15000
+    }
+  }
+}

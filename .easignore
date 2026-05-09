@@ -1,0 +1,11 @@
+.env
+.expo
+node_modules
+api-server.log
+api-server.err.log
+expo-server.log
+expo-server.err.log
+expo-web.log
+expo-web.err.log
+kiwoom-api-doc.pdf
+kiwoom-api-doc.txt

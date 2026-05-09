@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: sector-money-flow-api
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_PROVIDER
+        value: kiwoom
+      - key: REQUIRE_PROVIDER
+        value: true
+      - key: KIWOOM_BASE_URL
+        value: https://api.kiwoom.com
+      - key: KIWOOM_REQUEST_INTERVAL_MS
+        value: 180
+      - key: KIWOOM_RATE_LIMIT_RETRY_MS
+        value: 1200
+      - key: PROVIDER_CACHE_TTL_MS
+        value: 15000
+      - key: ALLOWED_ORIGINS
+        value: ""
+      - key: KIWOOM_APP_KEY
+        sync: false
+      - key: KIWOOM_SECRET_KEY
+        sync: false
