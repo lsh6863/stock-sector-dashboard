@@ -2,6 +2,8 @@
 
 KIS Developers Open API를 백엔드 프록시에서 호출하고, Expo/React Native 앱은 백엔드가 집계한 섹터별 거래대금 순위를 표시합니다.
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/lsh6863/stock-sector-dashboard)
+
 ## Architecture
 
 - `server/index.js`: KIS OAuth 토큰 발급, 토큰 캐시, 종목 현재가 호출, 지수 호출, 섹터 집계, API 캐시
