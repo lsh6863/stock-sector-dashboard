@@ -2,7 +2,7 @@ services:
   - type: web
     name: sector-money-flow-api
     runtime: node
-    plan: starter
+    plan: free
     buildCommand: npm ci
     startCommand: npm run server
     healthCheckPath: /health
