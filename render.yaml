@@ -1,8 +1,10 @@
 services:
   - type: web
     name: sector-money-flow-api
-    runtime: docker
+    runtime: node
     plan: starter
+    buildCommand: npm ci
+    startCommand: npm run server
     healthCheckPath: /health
     envVars:
       - key: NODE_ENV
